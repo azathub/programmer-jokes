@@ -1,0 +1,5 @@
+# Ignore the node_modules folder
+node_modules/
+
+# Ignore the specific HTML file
+1. Instructions.html

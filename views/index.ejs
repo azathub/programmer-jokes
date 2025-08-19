@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Joke Generator</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>😂 Programmers Joke </h1>
+
+        <% if (jokeType==='single' ) { %>
+            <p class="joke-text">
+                <%= joke %>
+            </p>
+            <% } else if (jokeType==='twopart' ) { %>
+                <div class="joke-twopart">
+                    <p class="setup">
+                        <%= setup %>
+                    </p>
+                    <p class="delivery">
+                        <%= delivery %>
+                    </p>
+                </div>
+                <% } else { %>
+                    <p class="error">No joke available.</p>
+                    <% } %>
+
+                        <form action="/" method="GET">
+                            <button type="submit">Tell me another joke</button>
+                        </form>
+    </div>
+</body>
+
+</html>
